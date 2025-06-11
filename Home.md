@@ -17,10 +17,6 @@ https://github.com/aayushi892/api_docs/
 2. API Discovery
 3. API Protection
 
-* 1. 1. 1. 
-1. 
-1. 
-
 > text for a quote 
 
 | col1 | col2| col3 |

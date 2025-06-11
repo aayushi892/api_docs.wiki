@@ -36,7 +36,7 @@ Tables in the wiki:
 ![image]()
 <div align="left">
       <a href="">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="">
       </a>
 </div>
 

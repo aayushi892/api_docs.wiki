@@ -2,7 +2,7 @@ Welcome to the api_docs wiki!
 
 # Introduction
 ## Body
-https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
+https://github.com/aayushi892/api_docs/
 
 
 # Table of Contents
@@ -35,7 +35,7 @@ Tables in the wiki:
 
 ![image]()
 <div align="left">
-      <a href="https://www.youtube.com">
+      <a href="">
          <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
 </div>
